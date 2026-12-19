@@ -1,26 +1,13 @@
-# Jett Red Door
+# Project Blu
 
-A Unity game production repository for 20 chapters, with Blender and 3D AI Studio art sources.
+A single Unity project for a planned 20-chapter game. Open the repository root in Unity Hub using the Editor pinned in ProjectSettings/ProjectVersion.txt. The project uses URP.
 
-## Start here
+Start with [ProjectStructure](Docs/ProjectStructure.md), [ChapterIndex](Docs/ChapterIndex.md), and [ArtWorkflow](Docs/ArtWorkflow.md).
 
-1. Create a Unity project in Unity Hub in a separate folder. Choose the Editor version and render pipeline for the game.
-2. Merge its `Assets/`, `Packages/` and `ProjectSettings/` into this repository root. Keep the chapter folders already here. Open the root in Unity and let the Editor generate asset metadata.
-3. Commit the Editor-generated files and all corresponding `.meta` files. Record the exact Editor version in `ProjectSettings/ProjectVersion.txt`.
-4. Install Git LFS before adding large art files. Check the repository's LFS storage and transfer allowances.
-5. Read [chapter index](Docs/ChapterIndex.md), [art workflow](Docs/ArtWorkflow.md), and [tool integration](Docs/ToolIntegration.md).
+The project owner maintains the authoritative story manuscript and Canva style reference separately. Consult those sources for story flow and asset design. Editable source art remains outside the Unity import tree.
 
-## Structure
+## Next level
 
-- `Assets/Game/Chapters/Chapter_01/ ... Chapter_20/` contains each chapter's Levels and Cutscenes folders.
-- `Assets/Game/Art/` contains imported models, materials, and textures.
-- `Assets/Game/Environments/` contains reusable environment prefabs and scene pieces.
-- `Assets/Game/Prefabs/`, `Scripts/`, `Audio/`, and `UI/` contain shared game content.
-- `ArtSource/Blender/` and `ArtSource/3D-AI-Studio/` hold editable source files and original exports outside Unity's import tree.
-- `Docs/Chapters/` holds chapter plans. `Tools/` is reserved for shared export tooling.
+Choose an unused chapter and level ID. Create Assets/Game/Chapters/Chapter_XX/Levels/Level_XX_YY/Data/ and the relevant local content folders. Create and save the scene in Unity beside Data. Use [LevelTemplate](Docs/LevelTemplate.md), add relevant scene parents and update the chapter index. The initial 01 level in each chapter is a planning placeholder.
 
-## Current state
-
-This is a production scaffold. It has no Editor-generated project settings, playable scenes, cinematics, or art assets yet. The 20 chapter types and titles are intentionally unassigned. Create actual scenes and Timeline assets inside Unity so the Editor creates their metadata.
-
-Keep `.meta` files with their assets and move imported assets through Unity. Use branches for chapter work and coordinate edits to shared binary files.
+The URP template's SampleScene and Settings remain in their original locations. They are template content. No production levels or models have been added.

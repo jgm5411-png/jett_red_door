@@ -1,26 +1,28 @@
 # Chapter index
 
-Chapter types and titles are open. Set each to Level, Cutscene, or Mixed as the story develops.
+Chapter titles follow the external story manuscript when approved for publication. Initial levels are planning placeholders without playable scenes. Chapter types and cutscene assignments remain TBD until design approval. The prologue and epilogue are outside the numbered chapter sequence.
 
-| Chapter | Type | Title | Plan |
-| --- | --- | --- | --- |
-| 01 | TBD | TBD | [Plan](Chapters/Chapter_01.md) |
-| 02 | TBD | TBD | [Plan](Chapters/Chapter_02.md) |
-| 03 | TBD | TBD | [Plan](Chapters/Chapter_03.md) |
-| 04 | TBD | TBD | [Plan](Chapters/Chapter_04.md) |
-| 05 | TBD | TBD | [Plan](Chapters/Chapter_05.md) |
-| 06 | TBD | TBD | [Plan](Chapters/Chapter_06.md) |
-| 07 | TBD | TBD | [Plan](Chapters/Chapter_07.md) |
-| 08 | TBD | TBD | [Plan](Chapters/Chapter_08.md) |
-| 09 | TBD | TBD | [Plan](Chapters/Chapter_09.md) |
-| 10 | TBD | TBD | [Plan](Chapters/Chapter_10.md) |
-| 11 | TBD | TBD | [Plan](Chapters/Chapter_11.md) |
-| 12 | TBD | TBD | [Plan](Chapters/Chapter_12.md) |
-| 13 | TBD | TBD | [Plan](Chapters/Chapter_13.md) |
-| 14 | TBD | TBD | [Plan](Chapters/Chapter_14.md) |
-| 15 | TBD | TBD | [Plan](Chapters/Chapter_15.md) |
-| 16 | TBD | TBD | [Plan](Chapters/Chapter_16.md) |
-| 17 | TBD | TBD | [Plan](Chapters/Chapter_17.md) |
-| 18 | TBD | TBD | [Plan](Chapters/Chapter_18.md) |
-| 19 | TBD | TBD | [Plan](Chapters/Chapter_19.md) |
-| 20 | TBD | TBD | [Plan](Chapters/Chapter_20.md) |
+| Chapter ID | Title | Type | Status | Levels | Cutscenes |
+|---|---|---|---|---|---|
+| Chapter_01 | TBD | TBD | Planned | Level_01_01 (placeholder) | TBD |
+| Chapter_02 | TBD | TBD | Planned | Level_02_01 (placeholder) | TBD |
+| Chapter_03 | TBD | TBD | Planned | Level_03_01 (placeholder) | TBD |
+| Chapter_04 | TBD | TBD | Planned | Level_04_01 (placeholder) | TBD |
+| Chapter_05 | TBD | TBD | Planned | Level_05_01 (placeholder) | TBD |
+| Chapter_06 | TBD | TBD | Planned | Level_06_01 (placeholder) | TBD |
+| Chapter_07 | TBD | TBD | Planned | Level_07_01 (placeholder) | TBD |
+| Chapter_08 | TBD | TBD | Planned | Level_08_01 (placeholder) | TBD |
+| Chapter_09 | TBD | TBD | Planned | Level_09_01 (placeholder) | TBD |
+| Chapter_10 | TBD | TBD | Planned | Level_10_01 (placeholder) | TBD |
+| Chapter_11 | TBD | TBD | Planned | Level_11_01 (placeholder) | TBD |
+| Chapter_12 | TBD | TBD | Planned | Level_12_01 (placeholder) | TBD |
+| Chapter_13 | TBD | TBD | Planned | Level_13_01 (placeholder) | TBD |
+| Chapter_14 | TBD | TBD | Planned | Level_14_01 (placeholder) | TBD |
+| Chapter_15 | TBD | TBD | Planned | Level_15_01 (placeholder) | TBD |
+| Chapter_16 | TBD | TBD | Planned | Level_16_01 (placeholder) | TBD |
+| Chapter_17 | TBD | TBD | Planned | Level_17_01 (placeholder) | TBD |
+| Chapter_18 | TBD | TBD | Planned | Level_18_01 (placeholder) | TBD |
+| Chapter_19 | TBD | TBD | Planned | Level_19_01 (placeholder) | TBD |
+| Chapter_20 | TBD | TBD | Planned | Level_20_01 (placeholder) | TBD |
+
+Consult the project owner's external story manuscript for chapter titles and flow. Update this index when the approved plan changes.
