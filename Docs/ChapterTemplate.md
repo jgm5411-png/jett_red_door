@@ -1,28 +1,16 @@
-# Chapter plan
+# Chapter planning template
 
-## Overview
+- Chapter ID
 - Title
-- Type: Level, Cutscene, or Mixed
+- Type (playable, cutscene-only, mixed)
 - Story purpose
-- Entry and exit
+- Status
+- Planned level IDs
+- Planned cutscene IDs
+- Shared content in Local
+- Source references and provenance
+- Dependencies and transitions
+- Validation checklist
 
-## Levels
-- Scene paths
-- Player goals and checkpoints
-- Environment and prefab needs
+Record approved plans under Docs/Chapters and update ChapterIndex.md.
 
-## Cutscenes
-- Sequence and shot list
-- Blender source paths
-- Rendered video or in-engine playback
-- Audio, transitions and skip behavior
-
-## Assets
-- Source and runtime paths
-- Origin and license
-- Import notes
-
-## Review
-- Playback and traversal
-- Performance
-- Completion status
